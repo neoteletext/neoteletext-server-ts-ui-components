@@ -21,9 +21,9 @@ beside this one.
 
 ## Into the programs that use it
 
-neoteletext-server-channels (kitchensink) and
-neoteletext-server-channel-hackaday commit the release under their own
-`vendor/`, beside the protocol release it was built against:
+neoteletext-server-channels (kitchensink) and each channel in a repository
+of its own commit the release under their own `vendor/`, beside the
+protocol release it was built against:
 
     cp tmp/release/neoteletext-server-ts-ui-components-<version>.tgz <consumer>/vendor/
     git -C <consumer> rm vendor/neoteletext-server-ts-ui-components-<old version>.tgz
@@ -60,4 +60,4 @@ own.
 teletext-server's `scripts/deploy.sh` copies neoteletext-server-channels
 to the host and runs `npm ci --omit=dev` there, which installs the
 release from its `vendor/`. That repository's `DEPLOYMENT.md` has the
-rest; neoteletext-server-channel-hackaday's `DEPLOYMENT.md` has its own.
+rest; a channel in a repository of its own has its own `DEPLOYMENT.md`.
